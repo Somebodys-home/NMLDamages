@@ -26,7 +26,9 @@ public class DamageListener implements Listener {
         HashMap<DamageType, Double> damage = event.getDamage();
         int noDamageTicks = event.getNoDamageTicks();
 
-        if (!DamageHelper.isMobDamageable(damaged) || event.getDamage().isEmpty() || damaged.isDead()) return;
+        if (!DamageHelper.isMobDamageable(damaged) || event.getDamage().isEmpty() || damaged.isDead()) {
+            return;
+        }
 
         switch (damagerSource) {
             case PLAYER -> {
