@@ -70,7 +70,7 @@
         </profile>
     </profiles>
 
-    <distributionManagement> <!-- For when you're making a github package outa it -->
+    <distributionManagement> <!-- For when you're making a github package outta it -->
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
@@ -82,10 +82,6 @@
         <repository>
             <id>papermc-repo</id>
             <url>https://repo.papermc.io/repository/maven-public/</url>
-        </repository>
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
         </repository>
         <repository>
             <id>github</id>
@@ -101,21 +97,21 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLPlayerStats</artifactId>
-            <version>8883bb4a53</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlplayerstats</artifactId>
+            <version>1.0-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLItems</artifactId>
-            <version>525fcfeaff</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlitems</artifactId>
+            <version>1.0-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLMobs</artifactId>
-            <version>42c2223114</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlmobs</artifactId>
+            <version>1.0-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

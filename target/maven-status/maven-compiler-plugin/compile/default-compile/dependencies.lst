@@ -1,4 +1,4 @@
-classpath:C:\Users\hypix\.m2\repository\io\papermc\paper\paper-api\26.4.1.build.93-beta\paper-api-26.4.1.build.93-beta.jar	3035749:1798434683756
+classpath:C:\Users\hypix\.m2\repository\io\papermc\paper\paper-api\26.4.1.build.94-beta\paper-api-26.4.1.build.94-beta.jar	3035749:1798537267675
 classpath:C:\Users\hypix\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar	3070217:1796743511343
 classpath:C:\Users\hypix\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar	10763:1777928872084
 classpath:C:\Users\hypix\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar	2199:1716325229948
@@ -47,10 +47,12 @@ classpath:C:\Users\hypix\.m2\repository\org\apache\httpcomponents\httpclient\4.5
 classpath:C:\Users\hypix\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar	327891:1716325230305
 classpath:C:\Users\hypix\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar	360738:1716325230545
 classpath:C:\Users\hypix\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.36\jcl-over-slf4j-1.7.36.jar	16555:1716325230330
-classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\NMLPlayerStats\8883bb4a53\NMLPlayerStats-8883bb4a53.jar	82106:1795230868730
+classpath:C:\Users\hypix\.m2\repository\io\github\NoOne\nmlplayerstats\1.0-SNAPSHOT\nmlplayerstats-1.0-SNAPSHOT.jar	39472:1798502261439
 classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\MenuSystem\2874d1bb00\MenuSystem-2874d1bb00.jar	38309:1786242333076
-classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\NMLConfig\4460f2fe0e\NMLConfig-4460f2fe0e.jar	4928:1795230869155
-classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\NMLItems\525fcfeaff\NMLItems-525fcfeaff.jar	109700:1795230869646
+classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\NMLCommands\74bba7815b\NMLCommands-74bba7815b.jar	4281:1795579079886
+classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\NMLConfig\eec34b3a04\NMLConfig-eec34b3a04.jar	5118:1795826892404
+classpath:C:\Users\hypix\.m2\repository\io\github\NoOne\nmlitems\1.0-SNAPSHOT\nmlitems-1.0-SNAPSHOT.jar	121479:1798446637710
 classpath:C:\Users\hypix\.m2\repository\org\jetbrains\annotations\24.1.0\annotations-24.1.0.jar	30570:1725368470066
 classpath:C:\Users\hypix\.m2\repository\com\github\MatrixCreations\MatrixColorAPI\v1.0.7\MatrixColorAPI-v1.0.7.jar	521587:1766200640997
-classpath:C:\Users\hypix\.m2\repository\com\github\Somebodys-home\NMLMobs\42c2223114\NMLMobs-42c2223114.jar	66361:1796183515075
+classpath:C:\Users\hypix\.m2\repository\io\github\NoOne\nmlmobs\1.0-SNAPSHOT\nmlmobs-1.0-SNAPSHOT.jar	33572:1798552339348
+classpath:C:\Users\hypix\.m2\repository\io\github\NoOne\nmlconfig\1.0-SNAPSHOT\nmlconfig-1.0-SNAPSHOT.jar	5096:1798540348817
